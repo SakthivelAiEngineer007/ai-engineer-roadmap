@@ -18,3 +18,21 @@ What I learned:
 - Writing functions that return a result
 - Choosing between options with `if`, `elif` and `else`
 - Handling wrong input with `try` and `except`
+
+## 1.2 Expense tracker
+
+A terminal program that records expenses and shows the total for each category. Expenses are saved to `expenses.csv` after every entry, so they are still there the next time it runs.
+
+Run it with Python 3:
+
+```
+python expense_tracker.py
+```
+
+What I learned:
+
+- Using a list of dictionaries to hold records
+- Repeating a menu with a `while` loop
+- Saving and loading a CSV file, and turning the text amounts back into numbers
+- Adding up totals by category with a dictionary
+- Handling a missing file with `FileNotFoundError`
